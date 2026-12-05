@@ -41,7 +41,8 @@ This project reads the values of potentiometers using an STM32F407 Discovery boa
 
 <div align="center">
 
-![proj](images/proj.png)
+![proj]<img width="643" height="104" alt="schema_1" src="https://github.com/user-attachments/assets/bd635035-f7ce-4d72-9063-36ec64f54750" />
+
 
 </div>
 
