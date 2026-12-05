@@ -2,17 +2,17 @@
 
 # 📡 STM32 WiFi Potentiometer Data Sender to ThingSpeak
 
-**Read a potentiometer with an STM32 and send the data to the ThingSpeak cloud over WiFi**
+**Read potentiometers with an STM32 and send the data to the ThingSpeak cloud over WiFi**
 
-![STM32](https://img.shields.io/badge/MCU-STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![WiFi](https://img.shields.io/badge/Connectivity-WiFi-2EA44F?style=for-the-badge)
+![STM32](https://img.shields.io/badge/MCU-STM32F407-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![ESP8266](https://img.shields.io/badge/WiFi-ESP8266-E7352C?style=for-the-badge)
 ![ThingSpeak](https://img.shields.io/badge/Cloud-ThingSpeak-F5A623?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
 [Description](#-description) •
+[Schema](#-schema) •
 [Hardware](#-hardware-used) •
 [Functionalities](#-key-functionalities) •
-[Demo](#-demo-video) •
 [License](#-license)
 
 </div>
@@ -23,7 +23,27 @@
 
 [À compléter : décrivez en 2-3 phrases ce que fait le projet.]
 
-This project reads the value of a potentiometer using an STM32 board and sends the data over WiFi to the ThingSpeak cloud platform for storage and visualization.
+This project reads the values of potentiometers using an STM32F407 Discovery board and sends the data over WiFi, through an ESP8266 module and an access point, to the ThingSpeak cloud platform for storage and analysis.
+
+---
+
+## 🗺️ Schema
+
+### Data Flow
+
+<div align="center">
+
+![schema_1](images/schema_1.png)
+
+</div>
+
+### Project Architecture
+
+<div align="center">
+
+![proj](images/proj.png)
+
+</div>
 
 ---
 
@@ -31,29 +51,21 @@ This project reads the value of a potentiometer using an STM32 board and sends t
 
 | Component | Purpose |
 |:--|:--|
-| 🧠 **STM32 Board** | [Modèle exact, ex. STM32F407G-DISC1] |
-| 🎚️ **Potentiometer** | Analog input read through the ADC |
-| 📶 **WiFi Module** | [Modèle, ex. ESP8266 / ESP-01] |
+| 🧠 **STM32F407 Discovery** | Main board: acquires the potentiometer values |
+| 🎚️ **Potentiometers (3.3V)** | Analog inputs read through the ADC |
+| 📶 **ESP8266** | WiFi module that transmits the data |
+| 🌐 **Access Point** | Connects the ESP8266 to the Internet |
+| ☁️ **ThingSpeak Cloud** | Data storage and analysis |
 
 ---
 
 ## ✨ Key Functionalities
 
-| Feature | Description |
+| Step | Description |
 |:--|:--|
-| 🎚️ **Potentiometer Reading** | [À compléter] |
-| 📡 **WiFi Transmission** | [À compléter] |
-| ☁️ **ThingSpeak Upload** | [À compléter] |
-
----
-
-## 🎬 Demo Video
-
-<div align="center">
-
-[![Watch the Demo](https://img.shields.io/badge/▶_Watch_the_Project_Demonstration-FF0000?style=for-the-badge&logo=googledrive&logoColor=white)](LIEN_DE_VOTRE_VIDEO)
-
-</div>
+| 📥 **Acquisition** | [À compléter : lecture des potentiomètres] |
+| 📤 **Transmission** | [À compléter : envoi des données via l'ESP8266 en WiFi] |
+| ☁️ **Storage + Analysis** | [À compléter : stockage et visualisation sur ThingSpeak] |
 
 ---
 
